@@ -1,4 +1,4 @@
-import { IconButton, IconButtonProps } from '@chakra-ui/react'
+import { IconButton, type IconButtonProps } from '@chakra-ui/react'
 import { forwardRef } from 'react'
 import { LuX } from 'react-icons/lu'
 

@@ -1,7 +1,7 @@
 import { Switch as ChakraSwitch } from '@chakra-ui/react'
 import { forwardRef } from 'react'
 
-export const Switch = forwardRef<HTMLInputElement, ChakraSwitch.RootProps>(
+export const Switch = forwardRef<HTMLLabelElement, ChakraSwitch.RootProps>(
   (props, ref) => {
     const { children, ...rootProps } = props
     return (
